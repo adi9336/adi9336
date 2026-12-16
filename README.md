@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <b>AI Systems Engineer</b> • <b>Full-Stack Builder</b> • <b>Workflow Automator</b><br />
+  <b>AI Systems Engineer</b> • <b>AI First-Principles Learner</b> • <b>Workflow Automator</b><br />
   Designing intelligence that <i>reasons</i>, <i>speaks</i>, <i>executes</i>, and <i>scales</i>.
 </p>
 
