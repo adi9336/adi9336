@@ -16,12 +16,12 @@
 
 ## About Me
 
-I build agentic software systems where LLMs do more than generate text. My work focuses on systems that can understand a request, plan the next steps, call tools, run multi-step workflows, validate outputs, and expose the whole process through clean product interfaces.
+I engineer production-grade AI systems where LLMs do more than generate text—they reason over live data, call tools deterministically, run multi-step workflows, and operate within strict latency and reliability budgets.
 
-I care about production-grade AI: modular architecture, real data paths, low-latency streaming backends, evaluation loops, observability, and systems that stay useful long after the demo is over.
+My focus is under the hood: modular agent orchestration, sub-second voice pipelines, GPU inference optimization, evaluation loops, observability, and systems built to hold up in production long after the demo is over.
 
 ```text
-Agent design      Graph-based orchestration, voice agents, tool use, memory, validation
-Backend systems   FastAPI services, async execution, workers, queues, real-time streaming
-Data workflows    RAG pipelines, retrieval, enrichment, scoring, analytics
-Product layer     React, TypeScript, Tailwind, Streamlit, interactive dashboards
+Agent systems     Graph-based orchestration, voice agents, tool use, memory, validation
+Inference & GPU   vLLM serving, CUDA graph tuning, H100 benchmarking, local SLMs (Ollama)
+Backend & async   FastAPI services, WebRTC/LiveKit streaming, workers, queues, sandboxing
+Data & retrieval  Hybrid RAG, speculative pre-fetching, pgvectorscale, TimescaleDB, evals
